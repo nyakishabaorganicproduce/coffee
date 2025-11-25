@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nyakishaba Organic Produce Limited | Robusta Coffee Export</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nyakishaba Organic Produce Limited - Ugandan Robusta coffee exporters: Screen 18, Screen 15, Screen 12 with strict quality control and reliable shipping." />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --coffee-dark: #3e2723;
+      --coffee-medium: #6d4c41;
+      --coffee-light: #f5f3eb;
+      --coffee-cream: #f8efe6;
+      --coffee-green: #388e3c;
+      --text-main: #212121;
+      --text-muted: #6f6f6f;
+      --border-soft: #e0d5c7;
+      --accent-gold: #b8860b;
+      --shadow-soft: 0 14px 30px rgba(0, 0, 0, 0.16);
+      --radius-lg: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: var(--coffee-light);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout helpers */
+    .container {
+      width: 95%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--coffee-dark);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* NAVBAR */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(245, 243, 235, 0.98);
+      backdrop-filter: blur(6px);
+      box-shadow: 0 0 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #795548, #3e2723);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fefefe;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .brand-text {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--coffee-dark);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    nav li a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--coffee-medium);
+      padding: 6px 10px;
+      border-radius: 999px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    nav li a:hover {
+      background: var(--coffee-dark);
+      color: #fff;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--coffee-dark), var(--coffee-medium));
+      color: #fff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--coffee-medium);
+      color: var(--coffee-medium);
+    }
+
+    .btn-outline:hover {
+      background: var(--coffee-medium);
+      color: #fff;
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* Mobile nav */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      cursor: pointer;
+    }
+
+    .nav-toggle span {
+      width: 22px;
+      height: 2px;
+      background: var(--coffee-dark);
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: var(--coffee-light);
+        flex-direction: column;
+        padding: 16px;
+        gap: 12px;
+        display: none;
+      }
+
+      nav ul.open {
+        display: flex;
+      }
+
+      .nav-buttons {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: flex;
+      }
+    }
+
+    /* HERO */
+    #home {
+      min-height: 82vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(56, 142, 60, 0.08);
+      color: var(--coffee-green);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: 2.3rem;
+      color: var(--coffee-dark);
+      margin-bottom: 12px;
+    }
+
+    .hero-title span {
+      color: var(--coffee-green);
+    }
+
+    .hero-text {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 20px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .hero-meta span strong {
+      color: var(--coffee-medium);
+    }
+
+    .hero-image-card {
+      background: var(--coffee-cream);
+      border-radius: 34px;
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-coffee-circle {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #8d6e63, #3e2723);
+      margin: 0 auto 18px auto;
+      position: relative;
+    }
+
+    .hero-coffee-circle::after {
+      content: "";
+      position: absolute;
+      inset: 24px;
+      border-radius: 50%;
+      border: 2px dashed rgba(255, 255, 255, 0.6);
+    }
+
+    .hero-image-card h3 {
+      text-align: center;
+      margin-bottom: 4px;
+      font-size: 1.05rem;
+      color: var(--coffee-dark);
+    }
+
+    .hero-image-card p {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+    }
+
+    .hero-stat {
+      text-align: center;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--coffee-dark);
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+      gap: 32px;
+      align-items: flex-start;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 22px 22px 24px 22px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      color: var(--coffee-dark);
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .card ul {
+      margin-left: 18px;
+      margin-top: 8px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(62, 39, 35, 0.07);
+      color: var(--coffee-dark);
+      font-size: 0.8rem;
+      margin-bottom: 6px;
+    }
+
+    .export-capacity {
+      display: grid;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .export-capacity span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* ACCORDIONS / DROPDOWNS */
+    .accordion {
+      display: grid;
+      gap: 10px;
+    }
+
+    .accordion-item {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-soft);
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .accordion-header {
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .accordion-title {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--coffee-dark);
+    }
+
+    .accordion-icon {
+      font-size: 1.1rem;
+      color: var(--coffee-medium);
+      transition: transform 0.2s;
+    }
+
+    .accordion-item.open .accordion-icon {
+      transform: rotate(90deg);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      padding: 0 16px;
+      transition: max-height 0.25s ease;
+      background: #fffdfa;
+    }
+
+    .accordion-inner {
+      padding: 10px 0 14px 0;
+      border-top: 1px dashed rgba(0, 0, 0, 0.05);
+    }
+
+    .accordion-inner p,
+    .accordion-inner li {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .accordion-inner ul {
+      margin-left: 18px;
+      margin-top: 6px;
+      display: grid;
+      gap: 4px;
+    }
+
+    /* EXPORT PROCESS */
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .timeline-step {
+      display: grid;
+      grid-template-columns: 40px minmax(0, 1fr);
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .timeline-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--coffee-dark);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .timeline-content h4 {
+      font-size: 0.95rem;
+      color: var(--coffee-dark);
+      margin-bottom: 4px;
+    }
+
+    .timeline-content p {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    .shipment-stats {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 18px;
+    }
+
+    .stat-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 14px 16px 16px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--coffee-dark);
+      margin-bottom: 2px;
+    }
+
+    .stat-caption {
+      font-size: 0.8rem;
+      color: var(--coffee-medium);
+    }
+
+    /* CONTACT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.2fr);
+      gap: 26px;
+    }
+
+    .contact-info {
+      display: grid;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .contact-info span strong {
+      color: var(--coffee-dark);
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .form-group {
+      display: grid;
+      gap: 4px;
+      font-size: 0.85rem;
+    }
+
+    .form-group label {
+      color: var(--coffee-dark);
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border 0.2s, box-shadow 0.2s;
+      background: #fffdfa;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--coffee-medium);
+      box-shadow: 0 0 0 2px rgba(109, 76, 65, 0.18);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .map-wrapper {
+      margin-top: 10px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+    }
+
+    .map-wrapper iframe {
+      width: 100%;
+      height: 230px;
+      border: 0;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* FOOTER */
+    footer {
+      background: #211412;
+      color: #e9e3dd;
+      padding: 26px 0 18px;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: 22px;
+      align-items: center;
+      font-size: 0.8rem;
+    }
+
+    .footer-left {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .footer-logo-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #8d6e63, #3e2723);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    .footer-logo-text {
+      font-weight: 500;
+      font-size: 0.85rem;
+    }
+
+    .footer-meta {
+      color: #c1b7aa;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      font-size: 0.8rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #f5f3eb;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .social-links a:hover {
+      background: #f5f3eb;
+      color: #211412;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 0.76rem;
+      color: #bcae9c;
+    }
+
+    @media (max-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-right {
+        text-align: left;
+      }
+
+      .social-links {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- Replace with your logo file if you have one -->
+        <div class="brand-logo">NO</div>
+        <div class="brand-text">Nyakishaba Organic Produce Ltd</div>
+      </div>
+
+      <nav>
+        <div class="nav-toggle" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul id="navMenu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#products">Coffee products</a></li>
+          <li><a href="#export-process">Export process</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-buttons">
+        <button class="btn btn-outline" onclick="scrollToSection('about')">About us</button>
+        <button class="btn btn-primary" onclick="scrollToSection('contact')">Request a quote</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO / HOME -->
+  <section id="home" class="section">
+    <div class="container hero">
+      <div>
+        <div class="hero-badge">
+          <span>100% Ugandan Robusta • Export-ready</span>
+        </div>
+        <h1 class="hero-title">
+          Premium <span>Robusta coffee</span> for serious buyers.
+        </h1>
+        <p class="hero-text">
+          Nyakishaba Organic Produce Limited specializes in exporting high-quality Robusta coffee
+          — Screen 18, Screen 15 and Screen 12 — sourced directly from farmers and processed
+          under strict quality controls for global markets.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="scrollToSection('contact')">
+            Request quote
+          </button>
+          <button class="btn btn-outline" onclick="scrollToSection('products')">
+            View coffee products
+          </button>
+        </div>
+        <div class="hero-meta">
+          <span><strong>Product focus:</strong> Robusta coffee, Screen 18 / 15 / 12</span>
+          <span><strong>Trade terms:</strong> EXW • FOB • CIF</span>
+        </div>
+      </div>
+
+      <aside class="hero-image-card">
+        <div class="hero-coffee-circle"></div>
+        <h3>Origin: Uganda</h3>
+        <p>Carefully selected cherries, graded and packed for export.</p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>10,000 t+</strong>
+            <span>Target annual export capacity*</span>
+          </div>
+          <div class="hero-stat">
+            <strong>&lt; 12%</strong>
+            <span>Moisture content</span>
+          </div>
+          <div class="hero-stat">
+            <strong>3 grades</strong>
+            <span>Screen 18 • 15 • 12</span>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:0.7rem;color:var(--text-muted);text-align:center;">
+          *You can adjust these statistics to reflect your actual capacity.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT PAGE -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Nyakishaba Organic Produce Limited</h2>
+        <p class="section-subtitle">
+          Background, mission, vision and why buyers should choose your coffee.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="card">
+          <div class="pill">Company background</div>
+          <p>
+            Nyakishaba Organic Produce Limited is a Ugandan coffee export company focused on
+            sustainably grown Robusta coffee. We work closely with farmers, farmer groups and
+            cooperatives to source cherries from fertile coffee-growing regions, ensuring
+            traceability from farm to export bag.
+          </p>
+          <p style="margin-top:8px;">
+            Our operations are designed to meet the requirements of international buyers who
+            demand consistent cup quality, clean appearance and reliable documentation with
+            every shipment.
+          </p>
+
+          <div style="margin-top:18px;">
+            <div class="pill">Mission</div>
+            <p>
+              To deliver consistent, high-quality Ugandan Robusta coffee to global buyers
+              while creating fair and sustainable value for farmers, communities and partners.
+            </p>
+          </div>
+
+          <div style="margin-top:18px;">
+            <div class="pill">Vision</div>
+            <p>
+              To be a trusted and preferred supplier of Ugandan Robusta coffee, recognized
+              for quality, reliability and transparent business relationships.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Why choose our coffee?</h3>
+          <ul>
+            <li>Direct sourcing from farmers with transparent supply chains.</li>
+            <li>Strict grading into Screen 18, 15 and 12 to match buyer specifications.</li>
+            <li>Controlled moisture content and clean cup profile.</li>
+            <li>Flexible trade terms (EXW, FOB, CIF) depending on your needs.</li>
+            <li>Clear communication throughout the export process and documentation.</li>
+          </ul>
+
+          <div style="margin-top:18px;">
+            <h3>Export capacity</h3>
+            <div class="export-capacity">
+              <span>• Planned capacity up to <strong>10,000 metric tons per year*</strong> of Robusta coffee.</span>
+              <span>• Ability to prepare mixed containers of Screen 18, 15 and 12 based on your blend requirements.</span>
+              <span>• Container stuffing and quality checks carried out before shipment.</span>
+            </div>
+            <p style="margin-top:6px;font-size:0.78rem;color:var(--text-muted);">
+              *Update this figure to match your actual confirmed capacity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COFFEE PRODUCTS PAGE -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Coffee Products</h2>
+        <p class="section-subtitle">
+          Robusta Screen 18, Screen 15 and Screen 12 with detailed processing and quality information.
+        </p>
+      </div>
+
+      <div class="accordion">
+        <!-- Screen 18 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">Robusta Screen 18</div>
+            <div class="accordion-icon">▶</div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <p>
+                Screen 18 is our largest bean size, often preferred for premium blends and
+                roasters who want a uniform appearance in the roast.
+              </p>
+              <ul>
+                <li>Carefully selected from fully ripe cherries.</li>
+                <li>Floatation and pre-cleaning to remove defects.</li>
+                <li>Machine-hulled and graded using screen size 18.</li>
+                <li>Handpicking to remove remaining visible defects.</li>
+                <li>Ideal for espresso blends and strong Robusta profiles.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Screen 15 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">Robusta Screen 15</div>
+            <div class="accordion-icon">▶</div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <p>
+                Screen 15 Robusta is a standard export grade suitable for a wide range of
+                commercial and industrial roasters.
+              </p>
+              <ul>
+                <li>Beans sorted to screen size 15 with minimal smaller beans.</li>
+                <li>Balanced profile suitable for instant coffee and blends.</li>
+                <li>Processed to achieve a clean physical appearance.</li>
+                <li>Consistent supply volumes for long-term contracts.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Screen 12 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">Robusta Screen 12</div>
+            <div class="accordion-icon">▶</div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <p>
+                Screen 12 is a smaller bean size, typically used in specific blends and
+                for certain soluble coffee applications.
+              </p>
+              <ul>
+                <li>Carefully graded to screen size 12 for uniformity.</li>
+                <li>Suitable for price-sensitive blends that still need stable quality.</li>
+                <li>Controlled defects and moisture to meet export requirements.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quality & Packaging Details -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">Quality details: moisture, grades, processing & packaging</div>
+            <div class="accordion-icon">▶</div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <p><strong>Moisture content</strong></p>
+              <ul>
+                <li>Target export moisture content: typically <strong>10–12%</strong>.</li>
+                <li>Measured using calibrated moisture meters before bagging.</li>
+              </ul>
+
+              <p style="margin-top:10px;"><strong>Grades & classification</strong></p>
+              <ul>
+                <li>Graded by screen size: Screen 18, Screen 15, Screen 12.</li>
+                <li>Physical defects reduced through mechanical and manual sorting.</li>
+                <li>Cupping and quality checks can be arranged on request.</li>
+              </ul>
+
+              <p style="margin-top:10px;"><strong>Processing methods</strong></p>
+              <ul>
+                <li><strong>Washed / wet processed</strong>: cherries pulped, fermented and washed to produce a clean cup.</li>
+                <li><strong>Sun-dried / natural</strong>: cherries dried on raised beds or patios, then hulled and graded.</li>
+                <li>Processing method can be adjusted to buyer specifications where possible.</li>
+              </ul>
+
+              <p style="margin-top:10px;"><strong>Packaging & loading</strong></p>
+              <ul>
+                <li>Standard export packaging in <strong>60 kg jute bags</strong> with or without inner liners.</li>
+                <li>Option for <strong>bulk big bags</strong> depending on buyer preference.</li>
+                <li>Labeling includes origin, grade, crop year and lot details.</li>
+                <li>Containers loaded and sealed under supervision, with photos and reports available on request.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPORT PROCESS PAGE -->
+  <section id="export-process" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Export Process</h2>
+        <p class="section-subtitle">
+          Clear steps from buyer specifications to shipping and documentation.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="timeline">
+          <div class="timeline-step">
+            <div class="timeline-number">1</div>
+            <div class="timeline-content">
+              <h4>Buyer sends specifications</h4>
+              <p>
+                You send us your detailed requirements: grade (Screen 18/15/12),
+                cup profile, quantity, packaging, preferred port, trade term
+                (EXW/FOB/CIF) and shipment schedule.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-number">2</div>
+            <div class="timeline-content">
+              <h4>Quotation (EXW / FOB / CIF)</h4>
+              <p>
+                We prepare a formal quotation based on your specifications:
+                <strong>EXW</strong> (ex-warehouse Uganda), <strong>FOB</strong> (free on board at agreed port)
+                or <strong>CIF</strong> (cost, insurance and freight to your destination port), including
+                payment terms and validity of the offer.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-number">3</div>
+            <div class="timeline-content">
+              <h4>Contract signing</h4>
+              <p>
+                Once terms are agreed, we sign a sales contract specifying quality,
+                quantity, shipment dates, documentation list, and responsibilities of
+                both parties.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-number">4</div>
+            <div class="timeline-content">
+              <h4>Payment terms & confirmation</h4>
+              <p>
+                Payment method is confirmed (e.g. bank transfer, LC, or other
+                agreed instrument), and any advance payment or LC issuance is completed
+                before processing and shipment preparations.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-number">5</div>
+            <div class="timeline-content">
+              <h4>Processing, grading and quality checks</h4>
+              <p>
+                Coffee is processed (washed or natural), hulled, graded (Screen 18/15/12),
+                and thoroughly checked for moisture content and physical defects.
+                Pre-shipment samples and photos can be shared for your approval.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-number">6</div>
+            <div class="timeline-content">
+              <h4>Shipping & documentation</h4>
+              <p>
+                Coffee is packed, loaded into containers and shipped. We prepare
+                export documents such as invoice, packing list, bill of lading,
+                certificate of origin and any other agreed documents, then share
+                copies with you for clearance at destination.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shipment statistics -->
+        <div class="shipment-stats">
+          <div class="stat-card">
+            <div class="stat-label">Planned annual export capacity*</div>
+            <div class="stat-value">10,000 MT</div>
+            <div class="stat-caption">Robusta coffee (all grades combined)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Typical container size</div>
+            <div class="stat-value">19–21 MT</div>
+            <div class="stat-caption">Per 20 ft container of bagged green coffee</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Grades offered</div>
+            <div class="stat-value">3</div>
+            <div class="stat-caption">Screen 18 • Screen 15 • Screen 12</div>
+          </div>
+        </div>
+        <p style="margin-top:8px;font-size:0.78rem;color:var(--text-muted);">
+          *Update these statistics with your actual capacity and shipment history when available.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Contact Us & Request a Quote</h2>
+        <p class="section-subtitle">
+          Send us your coffee specifications and we will respond with a detailed quotation.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Contact details</h3>
+          <div class="contact-info">
+            <span><strong>Phone / WhatsApp:</strong> +256 7XX XXX XXX</span>
+            <span><strong>Email:</strong> info@nyakishabaorganic.com</span>
+            <span><strong>Physical address:</strong> Plot XX, Kampala, Uganda (replace with your exact address)</span>
+            <span><strong>Working hours:</strong> Monday – Friday, 8:00 AM – 5:00 PM (EAT)</span>
+          </div>
+
+          <div class="map-wrapper">
+            <!-- Replace the src link with your exact location from Google Maps Share > Embed a map -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.836434547661!2d32.582519915334554!3d0.3475966997809637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbbff34c41f6b%3A0x2286108e67f52c16!2sKampala!5e0!3m2!1sen!2sug!4v1700000000000"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Request a quotation</h3>
+          <!-- Example using formsubmit.co (no backend needed). Replace YOUR_EMAIL with your email address. -->
+          <form class="contact-form" action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+            <!-- formsubmit options -->
+            <input type="hidden" name="_subject" value="New coffee quotation request - Nyakishaba Organic" />
+            <input type="hidden" name="_template" value="table" />
+
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="Name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="Email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="company">Company name</label>
+              <input type="text" id="company" name="Company" />
+            </div>
+
+            <div class="form-group">
+              <label for="grade">Required grade(s)</label>
+              <select id="grade" name="Grade(s)">
+                <option value="Screen 18">Screen 18</option>
+                <option value="Screen 15">Screen 15</option>
+                <option value="Screen 12">Screen 12</option>
+                <option value="Mixed / other">Mixed / other (specify below)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Estimated quantity (MT)</label>
+              <input type="number" id="quantity" name="Quantity (MT)" min="1" />
+            </div>
+
+            <div class="form-group">
+              <label for="term">Trade term</label>
+              <select id="term" name="Trade term">
+                <option value="EXW">EXW</option>
+                <option value="FOB">FOB</option>
+                <option value="CIF">CIF</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional details (port, packaging, timeline, etc.)</label>
+              <textarea id="message" name="Details"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-left">
+          <div class="footer-logo">
+            <div class="footer-logo-badge">NO</div>
+            <div class="footer-logo-text">
+              Nyakishaba Organic Produce Limited
+            </div>
+          </div>
+          <div class="footer-meta">
+            Registered business in Uganda. Registration No: XXXXX (replace with your actual registration number).
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <div class="social-links">
+            <a href="#" target="_blank" rel="noopener">Facebook</a>
+            <a href="#" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#" target="_blank" rel="noopener">X (Twitter)</a>
+          </div>
+          <div class="footer-meta">
+            Email: info@nyakishabaorganic.com • Phone: +256 7XX XXX XXX
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 Nyakishaba Organic Produce Limited. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT: Smooth scroll, mobile nav, accordions -->
+  <script>
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      window.scrollTo({
+        top: el.offsetTop - 70,
+        behavior: "smooth"
+      });
+    }
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById("navToggle");
+    const navMenu = document.getElementById("navMenu");
+    navToggle.addEventListener("click", () => {
+      navMenu.classList.toggle("open");
+    });
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("open");
+      });
+    });
+
+    // Accordion behavior
+    const accordionItems = document.querySelectorAll(".accordion-item");
+    accordionItems.forEach((item) => {
+      const header = item.querySelector(".accordion-header");
+      const content = item.querySelector(".accordion-content");
+
+      header.addEventListener("click", () => {
+        const isOpen = item.classList.contains("open");
+
+        // Close all
+        accordionItems.forEach((i) => {
+          i.classList.remove("open");
+          const c = i.querySelector(".accordion-content");
+          c.style.maxHeight = null;
+        });
+
+        // Open clicked (if it was not open)
+        if (!isOpen) {
+          item.classList.add("open");
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+
+    // Set initial maxHeight for any item you want open on load (optional)
+    // accordionItems[0].classList.add("open");
+    // const firstContent = accordionItems[0].querySelector(".accordion-content");
+    // firstContent.style.maxHeight = firstContent.scrollHeight + "px";
+  </script>
+</body>
+</html>
